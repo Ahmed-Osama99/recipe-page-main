@@ -21,8 +21,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [My Solution](https://www.frontendmentor.io/solutions/mobile-first-flexible-solution-W244pHCoWf)
+- Live Site URL: [Live URL](https://ahmed-osama99.github.io/recipe-page-main/)
 
 ## My process
 
@@ -57,5 +57,5 @@ if (viewportWidth <= 375) {
 
 ## Author
 
-- Frontend Mentor - [https://www.frontendmentor.io/profile/Ahmed-Osama99]
+- Frontend Mentor - [@Ahmed-Osama99](https://www.frontendmentor.io/profile/Ahmed-Osama99)
 - Codepen - [@ahmed-osama99](https://codepen.io/ahmed-osama99)
